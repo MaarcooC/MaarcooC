@@ -10,11 +10,14 @@
 ## 🌐・ Small projects:
 - 💻 [Myshell](https://github.com/MaarcooC/myshell) <br>
 - 📊 [Finance SaaS](https://github.com/MaarcooC/finance_saas) <br>
-- 🔒 [Elliptic Curve Diffie Hellman](https://github.com/MaarcooC/ECDH) <br>
+- 🐍 [Snake](https://github.com/MaarcooC/snake) <br>
 - 🌤️ [weatherWidget](https://github.com/MaarcooC/weatherWidget) <br>
 - 📄 [Fia Documents Discord BOT](https://github.com/MaarcooC/fia-doc-discordbot) <br>
-- 🐍 [Snake](https://github.com/MaarcooC/snake) <br>
 - 🔢 [Online Strange Calculator](https://github.com/MaarcooC/online_strange_calculator)
+
+## 🔬・ Research & Technical Reports:
+- 🔒 [Elliptic Curve Diffie Hellman](https://github.com/MaarcooC/ECDH) <br>
+- ⚡ [Sorting Algorithms in C](https://github.com/MaarcooC/sorting-algorithms-c) <br>
 
 ## 🌐・ Socials:
 - [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://www.tiktok.com/@marcoontrack?_r=1&_t=ZN-9AjtJJ26mtq)
