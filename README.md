@@ -16,8 +16,8 @@
 - 🔢 [Online Strange Calculator](https://github.com/MaarcooC/online_strange_calculator)
 
 ## 🔬・ Research & Technical Reports:
+- ⚡ [Sorting Algorithms in C](https://github.com/MaarcooC/c-sorting-algorithms) <br>
 - 🔒 [Elliptic Curve Diffie Hellman](https://github.com/MaarcooC/ECDH) <br>
-- ⚡ [Sorting Algorithms in C](https://github.com/MaarcooC/sorting-algorithms-c) <br>
 
 ## 🌐・ Socials:
 - [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://www.tiktok.com/@marcoontrack?_r=1&_t=ZN-9AjtJJ26mtq)
