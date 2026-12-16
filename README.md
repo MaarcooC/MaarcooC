@@ -7,16 +7,22 @@
 ## 🤝・ Public contributions:
 - ![TheAlgorithms](https://github.com/TheAlgorithms.png?size=20) [TheAlgorithms PHP](https://github.com/TheAlgorithms/PHP/pulls?q=is%3Apr+is%3Aclosed+author%3AMaarcooC) <br>
 
-## 🌐・ Small projects:
-- 🪪 [myCards](https://github.com/MaarcooC/myCards) <br>
-- 💻 [Myshell](https://github.com/MaarcooC/myshell) <br>
-- 📊 [Finance SaaS](https://github.com/MaarcooC/finance_saas) <br>
-- 🐍 [Snake](https://github.com/MaarcooC/snake) <br>
-- 📻 [CPP UDP Protocol](https://github.com/MaarcooC/myUDP-framework) <br>
+## 🏎️・ F1 Projects:
 - 🏎️ [myF1analytics](https://github.com/MaarcooC/myF1analytics) <br>
-- 🌤️ [weatherWidget](https://github.com/MaarcooC/weatherWidget) <br>
 - 📄 [Fia Documents Discord BOT](https://github.com/MaarcooC/fia-doc-discordbot) <br>
-- 🔢 [Online Strange Calculator](https://github.com/MaarcooC/online_strange_calculator)
+
+## 📱・ Everyday Use:
+- 🪪 [myCards](https://github.com/MaarcooC/myCards) <br>
+- 📊 [Finance SaaS](https://github.com/MaarcooC/finance_saas) <br>
+- 🌤️ [weatherWidget](https://github.com/MaarcooC/weatherWidget) <br>
+
+## ⚙️・ Systems & Networking:
+- 💻 [Myshell](https://github.com/MaarcooC/myshell) <br>
+- 📻 [CPP UDP Protocol](https://github.com/MaarcooC/myUDP-framework) <br>
+
+## 🎮・ Games & Fun:
+- 🐍 [Snake](https://github.com/MaarcooC/snake) <br>
+- 🔢 [Online Strange Calculator](https://github.com/MaarcooC/online_strange_calculator) <br>
 
 ## 🔬・ Research & Technical Reports:
 - ⚡ [Sorting Algorithms in C](https://github.com/MaarcooC/c-sorting-algorithms) <br>
