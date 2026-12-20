@@ -21,6 +21,7 @@
 - 📻 [CPP UDP Protocol](https://github.com/MaarcooC/myUDP-framework) <br>
 
 ## 🎮・ Games & Fun:
+- ⭐ [myGalaxyFlipper](https://github.com/MaarcooC/myGalaxyFlipper) <br>
 - 🐍 [Snake](https://github.com/MaarcooC/snake) <br>
 - 🔢 [Online Strange Calculator](https://github.com/MaarcooC/online_strange_calculator) <br>
 
